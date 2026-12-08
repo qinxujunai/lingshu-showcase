@@ -85,6 +85,7 @@ onScroll();
 const mb = createMacBook({
   storageKey: "lingshu.showcase.mbk",
   label: "灵枢运行终端演示",
+  defaultMode: innerWidth < 734 ? "collapsed" : "mini",
   idleIsland: "灵枢",
   idleCaption: "一切就绪",
   tags: { BOOT: "yellow", ASK: "blue", COUNCIL: "purple", VAULT: "green", RADAR: "cyan", STUDIO: "pink", DONE: "green" },
@@ -97,13 +98,13 @@ const mb = createMacBook({
 });
 
 const script = [
-  [0, { tag: "BOOT", msg: "灵枢已启动，记忆只在这台 Mac 上" }],
+  [0, { tag: "BOOT", msg: "灵枢已就绪，记忆已载入" }],
   [900, { tag: "VAULT", msg: "读取：我是谁 · 正在发生 · 交接摘要" }, { mood: "scanning", island: "读记忆", caption: "带上你的 4 份记忆", pct: 20 }],
-  [2000, { tag: "ASK", msg: "圆桌：我该不该辞职去做自媒体？" }, { mood: "thinking", island: "破题", caption: "① 先质疑问题本身", pct: 35 }],
-  [3200, { tag: "COUNCIL", msg: "② 翻账本：现金可撑 7 个月" }, { pct: 50, island: "翻账本", caption: "② 对齐现实约束" }],
-  [4300, { tag: "COUNCIL", msg: "③ 点将：芒格 · 纳瓦尔 · 卡尼曼" }, { pct: 65, island: "点将", caption: "③ 挑选该上桌的人" }],
+  [2000, { tag: "ASK", msg: "圆桌：未来两年把时间花在哪里，会让我更值钱？" }, { mood: "thinking", island: "破题", caption: "① 先质疑问题本身", pct: 35 }],
+  [3200, { tag: "COUNCIL", msg: "② 翻账本：长处是讲解与沟通" }, { pct: 50, island: "翻账本", caption: "② 对齐现实约束" }],
+  [4300, { tag: "COUNCIL", msg: "③ 点将：纳瓦尔 · 芒格 · 费曼" }, { pct: 65, island: "点将", caption: "③ 挑选该上桌的人" }],
   [5400, { tag: "COUNCIL", msg: "④ 红蓝对辩完成，分歧已标注" }, { pct: 82, island: "对辩", caption: "④ 独立证伪" }],
-  [6500, { tag: "DONE", msg: "⑤ 落刀 2 个动作，已写回账本" }, { mood: "idle", island: "完成", caption: "交接摘要已更新", pct: 100 }],
+  [6500, { tag: "DONE", msg: "⑤ 落刀：12 周验证计划已写回账本" }, { mood: "idle", island: "完成", caption: "交接摘要已更新", pct: 100 }],
 ];
 let demoTimers = [];
 function runDemo() {

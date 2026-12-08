@@ -135,6 +135,17 @@ img { display: block; }
 .section h2 { font-size: clamp(36px, 5.4vw, 56px); line-height: 1.08; font-weight: 700; letter-spacing: -.012em; }
 .lead { font-size: 21px; color: var(--body); max-width: 680px; margin-top: 22px !important; margin-left: 0 !important; }
 
+/* 用与不用 */
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 48px; }
+.cmp-col { border-radius: 22px; padding: 30px 28px; background: var(--soft); }
+.cmp-col.on { background: var(--ink); color: var(--page); }
+.cmp-label { font-size: 14px; font-weight: 600; color: var(--muted); }
+.cmp-col.on .cmp-label { color: color-mix(in srgb, var(--page) 60%, transparent); }
+.cmp-q { font-size: 15px; margin-top: 10px !important; color: var(--muted); }
+.cmp-col.on .cmp-q { color: color-mix(in srgb, var(--page) 60%, transparent); }
+.cmp-a { font-size: 19px; line-height: 1.55; margin-top: 14px !important; font-weight: 500; }
+.cmp-col:not(.on) .cmp-a { color: var(--muted); }
+
 /* 圆桌五步 */
 .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 56px; }
 .step {
@@ -230,7 +241,7 @@ img { display: block; }
   .steps { grid-template-columns: 1fr; }
   .step { min-height: 0; }
   .step h3 { margin-top: 10px; }
-  .tiles { grid-template-columns: 1fr; }
+  .tiles, .compare { grid-template-columns: 1fr; }
   .statement { padding: 110px 22px; }
   .layers { height: 360px; }
 }
