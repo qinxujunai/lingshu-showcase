@@ -7,4 +7,4 @@
 - 在线访问：https://qinxujunai.github.io/lingshu-showcase/
 - 申请体验 / 联系作者：https://qinxujunai.github.io/#contact
 
-结构：`index.html` + `assets/site.css` + `assets/site.js`；右下角的迷你 MacBook 演示组件来自开源的 [iPhonePhotoCleaner](https://github.com/qinxujunai/iPhonePhotoCleaner)（MIT）。
+结构：`index.html` + `assets/site.css` + `assets/site.js`；右下角的迷你终端演示组件来自开源的 [iPhonePhotoCleaner](https://github.com/qinxujunai/iPhonePhotoCleaner)（MIT）。

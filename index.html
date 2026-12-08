@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>灵枢 · 让人类最强的大脑，记住你是谁</title>
-  <meta name="description" content="灵枢是一款 macOS 原生 AI 工作台：多脑圆桌、六位导师、四层本地记忆、痛点雷达与一键出片。换一个 AI，它也认识你。" />
+  <title>灵枢 · 换一个 AI，它也记得你</title>
+  <meta name="description" content="灵枢是一个真正认识你的 AI 工作台：记忆是你自己的一个文件夹，换 Claude、Codex 还是 Gemini，它都记得你是谁、在做什么、上次说到哪。" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
-  <meta property="og:title" content="灵枢 · 让人类最强的大脑，记住你是谁" />
-  <meta property="og:description" content="多脑圆桌、六位导师、四层本地记忆。换一个 AI，它也认识你。" />
+  <meta property="og:title" content="灵枢 · 换一个 AI，它也记得你" />
+  <meta property="og:description" content="记忆是你自己的一个文件夹。换哪个 AI，它都记得你。" />
   <meta property="og:image" content="https://qinxujunai.github.io/lingshu-showcase/assets/lingshu-icon.png" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="assets/lingshu-icon.png" />
+  <link rel="icon" href="assets/brand/mark-64.png" />
   <link rel="apple-touch-icon" href="assets/lingshu-icon.png" />
   <link rel="stylesheet" href="assets/site.css" />
   <link rel="stylesheet" href="assets/macbook/macbook.css" />
@@ -27,13 +27,13 @@
 <body>
   <header class="nav" id="nav">
     <div class="nav-inner">
-      <a class="nav-brand" href="#top"><img src="assets/lingshu-icon.png" alt="" width="22" height="22" />灵枢</a>
+      <a class="nav-brand" href="#top"><img src="assets/brand/mark-64.png" alt="" width="22" height="22" />灵枢</a>
       <nav class="nav-links" id="navLinks">
-        <a href="#ask">圆桌</a>
-        <a href="#mentors">导师</a>
         <a href="#memory">记忆</a>
-        <a href="#create">看见与作品</a>
-        <a href="#craft">工艺</a>
+        <a href="#ask">回答</a>
+        <a href="#council">圆桌</a>
+        <a href="#mentors">导师</a>
+        <a href="#create">作品</a>
       </nav>
       <div class="nav-right">
         <button class="icon-btn" id="themeBtn" aria-label="切换深浅色">
@@ -51,73 +51,139 @@
     <!-- 1 · Hero -->
     <section class="hero">
       <img class="hero-icon" src="assets/lingshu-icon.png" width="112" height="112" alt="灵枢图标" />
-      <h1>灵枢</h1>
-      <p class="hero-line">让人类最强的大脑，记住你是谁。</p>
-      <p class="hero-sub">一个真正认识你的 AI 工作台。多脑圆桌、六位导师、四层记忆，<br class="wide" />从看见一个痛点，到做出一条作品。</p>
+      <p class="hero-name">灵枢</p>
+      <h1>换一个 AI，<br />它也记得你。</h1>
+      <p class="hero-sub">今天问 <span class="brain-swap" id="brainSwap">Claude</span>，明天换一个。<br class="wide" />你是谁、在做什么、上次说到哪——都还在。</p>
       <div class="cta-row">
-        <a class="pill" href="https://qinxujunai.github.io/#contact">申请邀请</a>
-        <a class="link-arrow" href="#ask">看看它怎么想</a>
+        <a class="pill" href="https://qinxujunai.github.io/#contact">申请体验</a>
+        <a class="link-arrow" href="#memory">它怎么记住你</a>
       </div>
+    </section>
 
-      <div class="film" id="film" aria-label="灵枢界面演示">
-        <div class="film-window">
-          <div class="film-bar"><i></i><i></i><i></i><span>灵枢</span></div>
-          <div class="film-body">
-            <aside class="film-side">
-              <b>问</b><span>看见</span><span>拾取</span><span>作品</span><span>我</span>
-            </aside>
-            <div class="film-chat">
-              <div class="film-q">AI 时代，未来两年把时间花在哪里，会让我更值钱？</div>
-              <div class="film-steps">
-                <div class="fs" data-i="0"><em>①</em>破题：你问的是「学什么」，真正的问题是「你的哪项长处会被 AI 放大」</div>
-                <div class="fs" data-i="1"><em>②</em>翻账本：你最擅长讲解与沟通，已经能熟练调用三种 AI 工具</div>
-                <div class="fs" data-i="2"><em>③</em>点将：纳瓦尔 · 芒格 · 费曼 · 一位一线 AI 产品经理</div>
-                <div class="fs" data-i="3"><em>④</em>对辩：追新工具 vs 深耕一项母技能，分歧已标注</div>
-                <div class="fs" data-i="4"><em>⑤</em>落刀：每周把一个 AI 实战讲成一条内容，连续 12 周看反馈</div>
+    <!-- 2 · 陈述屏 -->
+    <section class="statement" id="statement">
+      <p class="lightup" data-lightup>每次新对话，你都要重新介绍一遍自己。</p>
+      <p class="statement-sub">灵枢让这件事只发生一次。</p>
+    </section>
+
+    <!-- 3 · 记忆：三拍 sticky -->
+    <section class="memory" id="memory">
+      <div class="memory-track" id="memoryTrack">
+        <div class="memory-stage">
+          <div class="memory-copy">
+            <p class="eyebrow">记忆</p>
+            <div class="beats">
+              <article class="beat on" data-beat="0">
+                <h2>它属于你。</h2>
+                <p>灵枢的记忆，就是你电脑上一个普通的文件夹。四个抽屉：你是谁、正在发生、你攒下的知识、每一次对话。</p>
+              </article>
+              <article class="beat" data-beat="1">
+                <h2>换 AI，不失忆。</h2>
+                <p>每次对话结束，灵枢写下一页交接摘要。明天换 Claude、Codex 还是 Gemini，打开的都是同一个文件夹，接着上次往下聊。</p>
+              </article>
+              <article class="beat" data-beat="2">
+                <h2>能读，能改，能带走。</h2>
+                <p>全是纯文本。哪句不对，直接改；不想用了，整个文件夹拷走。没有黑箱，也没有锁定。</p>
+              </article>
+            </div>
+            <div class="beat-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+          </div>
+
+          <div class="finder" id="finder" data-beat="0" aria-label="记忆文件夹示意">
+            <div class="finder-head"><span>我的记忆</span><span class="finder-brain" id="finderBrain">Claude 正在读</span></div>
+            <div class="finder-body">
+              <ul class="tree">
+                <li class="dir" data-g="core"><b>我是谁</b>
+                  <ul><li>背景.md</li><li>价值观与边界.md</li></ul></li>
+                <li class="dir" data-g="now"><b>正在发生</b>
+                  <ul><li data-f="ledger">现实账本.md</li><li>下一步.md</li><li data-f="handoff">交接摘要.md</li></ul></li>
+                <li class="dir" data-g="know"><b>我的知识</b>
+                  <ul><li>为什么讲解是一种杠杆.md</li><li>…… 42 篇</li></ul></li>
+                <li class="dir" data-g="log"><b>对话足迹</b>
+                  <ul><li>claude · 12 次</li><li>codex · 7 次</li><li>gemini · 3 次</li></ul></li>
+              </ul>
+              <div class="doc" id="doc">
+                <div class="doc-pane" data-pane="0">
+                  <p class="doc-title">背景.md</p>
+                  <p>做了 6 年培训讲师，擅长把复杂的事讲清楚。</p>
+                  <p>正在用 AI 做内容，三种工具都上手了。</p>
+                  <p>不碰借钱创业，每周最多拿出 10 小时。</p>
+                </div>
+                <div class="doc-pane" data-pane="1">
+                  <p class="doc-title">交接摘要.md</p>
+                  <p><em>真问题</em>不是学什么，是哪项长处会被 AI 放大。</p>
+                  <p><em>下一步</em>每周把一个 AI 实战讲成一条内容。</p>
+                  <p><em>止损</em>6 周内没有一条超过平时 3 倍，就换题。</p>
+                  <p class="doc-from">上次由 Claude 写下 · 今天 Codex 接着用</p>
+                </div>
+                <div class="doc-pane" data-pane="2">
+                  <p class="doc-title">现实账本.md</p>
+                  <p>本月可投入时间：<s>20 小时</s> <ins>12 小时</ins></p>
+                  <p>已发内容：4 条</p>
+                  <p>最好的一条：讲 AI 做表格，收藏是平时的 3 倍。</p>
+                  <p class="doc-from">你刚刚改了一行，下次提问就按新的来</p>
+                </div>
               </div>
-              <div class="film-foot">由 Claude 回答 · 带上了你的 4 份记忆</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2 · 陈述屏 -->
-    <section class="statement" id="statement">
-      <p class="lightup" data-lightup>换一个 AI，它就忘了你是谁。灵枢不会。</p>
-    </section>
-
-    <!-- 3 · 圆桌 -->
+    <!-- 4 · 用与不用 + 依据 -->
     <section class="section" id="ask">
-      <p class="eyebrow">问 · 圆桌</p>
-      <h2>你问的是头痛，<br />它先去看你的胃。</h2>
-      <p class="lead">大多数 AI 顺着问题回答。灵枢的圆桌先质疑问题本身，再翻你的现实账本，挑选真正该上桌的人，让他们互相反驳，最后只给你 1–3 个可验证的动作。</p>
+      <p class="eyebrow">回答</p>
+      <h2>同一个问题，<br />答案只对你成立。</h2>
       <div class="compare">
         <div class="cmp-col">
-          <p class="cmp-label">普通 AI</p>
-          <p class="cmp-q">「AI 时代，未来两年把时间花在哪里，会让我更值钱？」</p>
+          <p class="cmp-label">没有灵枢</p>
+          <p class="cmp-q">「AI 时代，未来两年把时间花在哪里，会让未来的自己更加值钱？」</p>
           <p class="cmp-a">学 Python、学提示词、学数据分析、关注行业趋势、建立个人品牌……一份对谁都成立的清单。</p>
         </div>
         <div class="cmp-col on">
-          <p class="cmp-label">灵枢</p>
+          <p class="cmp-label">用灵枢</p>
           <p class="cmp-q">同一个问题</p>
-          <p class="cmp-a">先翻你的记忆：你最擅长把复杂的事讲清楚，已经在用三种 AI 工具。所以答案不是再学一门新技能，而是把「讲解」变成被 AI 放大的杠杆——并给你一个 12 周就能验证的动作。</p>
+          <p class="cmp-a">你做了 6 年讲师，三种 AI 工具都已上手。所以不必再追一门新技能——把「讲清楚」这项老本事，变成被 AI 放大的杠杆。先用 12 周验证。</p>
         </div>
       </div>
-      <div class="steps" id="steps">
-        <article class="step"><span>01</span><h3>破题</h3><p>把表面问题升维到真问题，并先验证前提是否成立。</p></article>
-        <article class="step"><span>02</span><h3>翻账本</h3><p>读取你本机的近况台账：现金、进度、上一次的结论。</p></article>
-        <article class="step"><span>03</span><h3>点将</h3><p>按问题动态挑 3–5 位头脑，并写明为什么是他们。</p></article>
-        <article class="step"><span>04</span><h3>对辩</h3><p>红蓝两方独立证伪，分歧保留，不和稀泥。</p></article>
-        <article class="step"><span>05</span><h3>落刀</h3><p>1–3 个能在一周内验证的动作，一键写回你的账本。</p></article>
+
+      <div class="answer-demo">
+        <div class="answer-card">
+          <p class="answer-text">建议你接下来 12 周，每周把一个自己真用过的 AI 实战讲成一条内容。你最好的一条是讲 AI 做表格的，从这个方向开始。</p>
+          <div class="evidence">
+            <span class="ev-label">依据你的记忆</span>
+            <span class="ev-chip">做了 6 年培训讲师<em>背景.md</em></span>
+            <span class="ev-chip">讲 AI 做表格，收藏是平时的 3 倍<em>现实账本.md</em></span>
+          </div>
+        </div>
+        <div class="remember-card">
+          <p class="remember-title">要记下这条吗？</p>
+          <p class="remember-row">「每周最多拿出 12 小时」</p>
+          <div class="remember-btns"><span class="mini-pill">记下</span><span class="mini-ghost">不用</span></div>
+        </div>
       </div>
+      <p class="fineprint">回答下方标出它用了你哪几条记忆。只有真的用到了才会标，不凑数。你随口说的新事实，它会问你要不要记下——不经你同意，什么都不写。</p>
     </section>
 
-    <!-- 4 · 导师 -->
-    <section class="section soft" id="mentors">
+    <!-- 5 · 圆桌：竖向时间线 -->
+    <section class="section soft" id="council">
+      <p class="eyebrow">圆桌</p>
+      <h2>你问的是头痛，<br />它先去看你的胃。</h2>
+      <p class="lead">大多数 AI 顺着问题回答。圆桌先质疑问题本身，再对照你的现实，请合适的人上桌互相反驳，最后只给你 1–3 个能验证的动作。</p>
+      <ol class="vline" id="vline">
+        <li><span class="vt">破题</span><p>你问的是「学什么」，真正的问题是「你的哪项长处会被 AI 放大」。</p></li>
+        <li><span class="vt">对照现实</span><p>每周 12 小时，讲解是长处，三种工具已上手。</p></li>
+        <li><span class="vt">请人上桌</span><p>纳瓦尔、芒格、费曼，再加一位一线 AI 产品经理——并写明为什么是他们。</p></li>
+        <li><span class="vt">互相反驳</span><p>追新工具，还是深耕一项母技能？分歧保留，不和稀泥。</p></li>
+        <li><span class="vt">落到动作</span><p>每周一条 AI 实战讲解，连续 12 周；6 周没起色就换题。一键写进下一步。</p></li>
+      </ol>
+    </section>
+
+    <!-- 6 · 导师 -->
+    <section class="section" id="mentors">
       <p class="eyebrow">导师</p>
       <h2>六位导师，<br />从极浅讲到深处。</h2>
-      <p class="lead">先定位病灶，再用费曼的方式讲：一个起源故事，一条核心原理，一组红蓝边界，最后落到你自己的生活与账本。</p>
+      <p class="lead">先找到病灶，再用费曼的方式讲：一个起源故事，一条核心原理，一组边界，最后落到你自己的生活。</p>
       <div class="rail" id="rail">
         <article class="mentor"><h3>数理逻辑</h3><p>把模糊的担心，变成可以计算的概率与期望。</p><small>极浅 → 贝叶斯更新</small></article>
         <article class="mentor"><h3>财务商业</h3><p>任何决定，先算清现金流、机会成本与复利。</p><small>极浅 → 单位经济模型</small></article>
@@ -128,69 +194,59 @@
       </div>
     </section>
 
-    <!-- 5 · 记忆 -->
-    <section class="section dark" id="memory">
-      <p class="eyebrow">记忆</p>
-      <h2>四层记忆，<br />只属于你。</h2>
-      <p class="lead">全部是你能读、能改、能带走的 Markdown 文件。每次对话结束，灵枢都会写下一份交接摘要——明天换 Claude、Codex 或 Gemini，都能接着干。</p>
-      <div class="layers" id="layers">
-        <div class="layer" style="--i:0"><b>我是谁</b><span>背景、价值观、边界。很少变，但决定一切回答的底色。</span></div>
-        <div class="layer" style="--i:1"><b>正在发生</b><span>现金、进度、最近的复盘与交接摘要。</span></div>
-        <div class="layer" style="--i:2"><b>我的知识</b><span>拾取、精校过的文章与视频文字稿。</span></div>
-        <div class="layer" style="--i:3"><b>对话足迹</b><span>每一次直问、圆桌、导师，按大脑自动归档。</span></div>
-      </div>
-      <p class="promise">不上传、不同步、不训练。密钥交给系统钥匙串保管。</p>
-    </section>
-
-    <!-- 6 · 看见 + 作品 -->
-    <section class="section" id="create">
-      <p class="eyebrow">看见 · 拾取 · 作品</p>
+    <!-- 7 · 收集 + 作品 -->
+    <section class="section soft" id="create">
+      <p class="eyebrow">收集 · 作品</p>
       <h2>从一条热评，<br />到一条作品。</h2>
       <div class="tiles">
         <article class="tile">
-          <h3>看见</h3>
-          <p>扫描 B 站、GitHub、Hacker News 的热点与高赞评论，读出背后真实的痛点。内置精读，不用跳出去。</p>
+          <h3>收集</h3>
+          <p>贴一条链接，存成干净的文字；或者看看今天的热点和高赞评论，读出背后真实的痛点。收下的东西，提问时会被用上。</p>
           <ul class="radar">
             <li><b>“每次换模型都要重新解释我是谁”</b><span>高赞评论 · 2.1k</span></li>
-            <li><b>“本地转写太占内存，8G 跑不动”</b><span>GitHub Issue · 340</span></li>
+            <li><b>“收藏了三百篇文章，一篇都没再打开过”</b><span>GitHub Issue · 340</span></li>
             <li><b>“AI 建议都很对，但没一条能落地”</b><span>Hacker News · 512</span></li>
           </ul>
         </article>
         <article class="tile">
           <h3>作品</h3>
-          <p>一段文字变成一条竖屏短视频。每一步你确认了，才进入下一步。</p>
+          <p>任何一段回答，点「做成视频」，变成一条竖屏短视频。每一步你点头，才进入下一步。</p>
           <ol class="timeline">
-            <li><b>稿件</b><span>任意文案、热点或文字稿，一键带入</span></li>
+            <li><b>稿件</b><span>回答、热点或文字稿，一键带入</span></li>
             <li><b>分幕</b><span>固定画面母版，多音字提前标出</span></li>
-            <li><b>配音与配乐</b><span>中文男声试听，配乐自动让位人声</span></li>
+            <li><b>配音与配乐</b><span>先试听，配乐自动让位人声</span></li>
             <li><b>样片与导出</b><span>9:16 预览，满意再出片</span></li>
           </ol>
         </article>
       </div>
     </section>
 
-    <!-- 7 · 工艺 -->
-    <section class="section soft" id="craft">
-      <p class="eyebrow">工艺</p>
-      <h2>后台的每一步，<br />都看得见。</h2>
-      <p class="lead">右下角这台迷你 MacBook 就是灵枢里的那一台。拖动它，它会吸附到最近的角落；点一下屏幕里的小猫试试。</p>
-      <div class="cta-row"><button class="pill ghost" id="replay">再跑一遍演示</button></div>
+    <!-- 8 · 隐私 + 工艺 -->
+    <section class="section" id="craft">
+      <p class="eyebrow">诚实地说</p>
+      <h2>你的记忆，<br />只在你自己手里。</h2>
+      <div class="facts">
+        <div class="fact"><b>存在哪</b><p>你自己电脑上的一个文件夹。我们没有服务器，也就没有你的数据。</p></div>
+        <div class="fact"><b>发给谁</b><p>提问时，只有相关的几段会随问题发给你选的那个 AI。别的不发。</p></div>
+        <div class="fact"><b>不想带</b><p>点一下「无痕提问」：不带记忆，也不留记录。</p></div>
+        <div class="fact"><b>怎么调用</b><p>只走各家官方的命令行工具或官方 API，密钥交给系统钥匙串。</p></div>
+      </div>
+      <p class="craft-note">右下角这块小屏就是灵枢里的那一块，后台的每一步都在上面滚动。拖动它会吸附到最近的角落；点一下里面的小猫。 <button class="text-btn" id="replay">再演示一遍</button></p>
     </section>
 
-    <!-- 8 · 结尾 -->
+    <!-- 9 · 结尾 -->
     <section class="closing">
       <img src="assets/lingshu-icon.png" width="72" height="72" alt="" />
       <h2>灵枢正在邀请制体验。</h2>
-      <p>如果你也想让 AI 真正记住你，欢迎来聊。</p>
+      <p>如果你也想让 AI 真正记住你，来聊聊。</p>
       <div class="cta-row">
-        <a class="pill" href="https://qinxujunai.github.io/#contact">联系我</a>
-        <a class="link-arrow" href="https://qinxujunai.github.io/">认识作者</a>
+        <a class="pill" href="https://qinxujunai.github.io/#contact">申请体验</a>
       </div>
     </section>
   </main>
 
   <footer class="foot">
-    <p>灵枢 · 仅作产品展示，本站不提供下载。所有模型调用均走官方 CLI 或官方 API。</p>
+    <p>灵枢 · 仅作产品展示，本站不提供下载。<a href="https://qinxujunai.github.io/">认识作者</a></p>
     <p>© 2026 qinxujunai</p>
   </footer>
 </body>
